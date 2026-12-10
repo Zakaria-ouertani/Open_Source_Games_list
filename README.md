@@ -144,6 +144,7 @@ Those are the platforms the game is compatible with be it "**official**" or thro
 * [Cataclysm: Bright Nights](https://github.com/cataclysmbnteam/Cataclysm-BN/) \[***ALMW***\] - Cataclysm: Bright Nights, A fork/variant of Cataclysm:DDA by CleverRaven.
 * [OpenRCT2](https://openrct2.io/) \[***ALMW***\] - Open source re-implementation of RollerCoaster Tycoon 2.
 * [Cubyz](https://pixelguys.github.io/Cubyz-Website/) \[***LW***\] - Cubyz is a 3D voxel sandbox game (inspired by Minecraft).
+* [Metacube](https://metacube.games) \[***ALMW***\] - Free-to-play MIT open-source multiplayer 3D voxel browser MMO with 16.7M shared blocks ([source](https://github.com/metacube-games/metacube.games)).
 * [Luanti](https://www.luanti.org/en/) \[***ALMW***\] - An open-source voxel game creation platform
 
 # Shooter
