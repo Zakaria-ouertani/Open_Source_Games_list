@@ -178,6 +178,7 @@ Those are the platforms the game is compatible with be it "**official**" or thro
 Sauron-style Lord of Darkness with the goal of conquering the world.
 * [Mindustry](https://mindustrygame.github.io/) \[***ALMW***\] - A sandbox tower-defense game.
 * [OpenRA](https://github.com/OpenRA/OpenRA) \[***BLMW***\] - Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert.
+* [Paper Generals](https://papergenerals.com/) \[***OX***\] - Play chess, xiangqi or shogi for free in a browser against a friend or the computer ([source](https://github.com/hehehai/papergenerals)).
 * [Tanks of Freedom](https://github.com/w84death/Tanks-of-Freedom) - \[***ALMOW***\]
 * [The Battle for Wesnoth](https://www.wesnoth.org/)\[***ALMW***\] - The Battle for Wesnoth is a free and open-source turn-based strategy video game with a high fantasy setting.
 * [TripleA](https://triplea-game.org/)\[***LMW***\] - The World's Foremost Open Source Grand Strategy Game.
